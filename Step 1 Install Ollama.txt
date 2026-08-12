@@ -1,0 +1,23 @@
+Step 1: Install Ollama
+
+	Open PowerShell and run:
+
+	irm https://ollama.com/install.ps1 | iex
+
+Step 2: Check that Ollama is installed
+
+	After installation, open a new PowerShell window and run:
+	
+	ollama
+
+Step 3: Pull a model
+
+	For your ingredient checker, start with a small model first:
+
+	ollama pull llama3.2
+
+Step 4: Test it locally
+
+	Run:
+	
+	ollama run llama3.2
